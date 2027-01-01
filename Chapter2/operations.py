@@ -19,3 +19,15 @@ print(len(str1), len(str2), len(str3))
 
 print("basic operations \n in string")
 print(str1 + " " + str2)
+
+
+# indexing
+
+name = "saurav singh mehta"
+print(name[0])
+
+# name[0] = 'g' # error (not allowed) (string is immutable in python)
+print(name)
+
+
+# slicing
