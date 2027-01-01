@@ -16,3 +16,10 @@ print(dict)
 
 print(type(dict))
 print(dict.get("username"))
+
+# empty dict
+empty_dict = {}
+print(empty_dict, type(empty_dict))
+
+empty_dict["name"] = "saurav"
+print(empty_dict)
