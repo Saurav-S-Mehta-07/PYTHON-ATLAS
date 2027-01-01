@@ -16,3 +16,8 @@ print(type(set1), type(set2))
 
 set3= {"hello", "saurav","saurav", 1}
 print(len(set3), set3)
+
+# 
+
+set = {9, 9.0}
+print(set) #{9}
