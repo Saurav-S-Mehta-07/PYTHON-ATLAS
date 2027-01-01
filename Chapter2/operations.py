@@ -31,3 +31,11 @@ print(name)
 
 
 # slicing
+str = "saurav singh mehta"
+print(str[1:4])
+print(str[:4])
+print(str[1:])
+
+# negative str
+str = "apple"
+print(str[-3:-1])
