@@ -1,0 +1,3 @@
+java is a programming language.
+java is very easy language to learn.
+java has easy syntax.
